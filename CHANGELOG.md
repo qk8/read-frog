@@ -1,5 +1,19 @@
 # @read-frog/extension
 
+## 1.71.3
+
+### Patch Changes
+
+- [#2846](https://github.com/mengxi-ream/read-frog/pull/2846) [`706cf5c`](https://github.com/mengxi-ream/read-frog/commit/706cf5c063d91e11c557f1601f4dc62df95215b0) Thanks [@mengxi-ream](https://github.com/mengxi-ream)! - fix(background): keep sign-in working in browsers without right-click menus for extensions
+
+- [#2843](https://github.com/mengxi-ream/read-frog/pull/2843) [`4bab82a`](https://github.com/mengxi-ream/read-frog/commit/4bab82a2730821444f1fcbd0fe208f5c84e6ae56) Thanks [@mengxi-ream](https://github.com/mengxi-ream)! - perf(translation): use far less CPU and memory on pages full of ad iframes
+
+- [#2844](https://github.com/mengxi-ream/read-frog/pull/2844) [`edb67af`](https://github.com/mengxi-ream/read-frog/commit/edb67afedd6176765baddc395846ec7d81a369a3) Thanks [@mengxi-ream](https://github.com/mengxi-ream)! - fix(selection-toolbar): show the translation popup's title in the interface language
+
+- [#2746](https://github.com/mengxi-ream/read-frog/pull/2746) [`9421201`](https://github.com/mengxi-ream/read-frog/commit/942120146517ebf49212548a4f21d89fca3ab81f) Thanks [@taiiiyang](https://github.com/taiiiyang)! - fix(subtitles): stop reporting cancelled subtitle starts as failures and say why a start failed
+
+- [#2842](https://github.com/mengxi-ream/read-frog/pull/2842) [`00cbf24`](https://github.com/mengxi-ream/read-frog/commit/00cbf2491d4983c71dcf63a1359a72e0b853ad6f) Thanks [@mengxi-ream](https://github.com/mengxi-ream)! - fix(site-rules): on YouTube in bilingual mode, show the whole translation of long comments, channel posts, search result descriptions and the title in the Shorts player, instead of hiding it in the part YouTube folds away
+
 ## 1.71.2
 
 ### Patch Changes
